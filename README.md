@@ -13,12 +13,14 @@
 * https://github.com/rtk-ai/rtk
 * https://github.com/dotnet/skills
 * https://github.com/openai/codex-plugin-cc
+* https://github.com/microsoft/playwright-mcp
 
 # Plugin/Tool/Skills (Codex App)
 * https://github.com/obra/superpowers
 * https://github.com/upstash/context7
 * https://github.com/dotnet/skills
-* https://github.com/rtk-ai/rtk 
+* https://github.com/rtk-ai/rtk
+* https://github.com/microsoft/playwright-mcp
 
 # Tools/IDE/Extensions
 * https://code.visualstudio.com/
