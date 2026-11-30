@@ -14,6 +14,7 @@
 * https://github.com/dotnet/skills
 * https://github.com/openai/codex-plugin-cc
 * https://github.com/microsoft/playwright-mcp
+* https://github.com/cathrynlavery/diagram-design
 
 # Plugin/Tool/Skills (Codex App)
 * https://github.com/obra/superpowers
