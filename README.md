@@ -15,6 +15,7 @@
 * https://github.com/openai/codex-plugin-cc
 * https://github.com/microsoft/playwright-mcp
 * https://github.com/cathrynlavery/diagram-design
+* https://github.com/wondelai/skills
 
 # Plugin/Tool/Skills (Codex App)
 * https://github.com/obra/superpowers
@@ -22,6 +23,7 @@
 * https://github.com/dotnet/skills
 * https://github.com/rtk-ai/rtk
 * https://github.com/microsoft/playwright-mcp
+* https://github.com/wondelai/skills
 
 # Tools/IDE/Extensions
 * https://code.visualstudio.com/
