@@ -16,6 +16,8 @@
 * https://github.com/microsoft/playwright-mcp
 * https://github.com/cathrynlavery/diagram-design
 * https://github.com/wondelai/skills (https://skills.wondel.ai/skills/)
+* https://github.com/CodeGraphContext/CodeGraphContext
+* https://github.com/oraios/serena
 
 # Plugin/Tool/Skills (Codex App)
 * https://github.com/obra/superpowers
@@ -24,6 +26,8 @@
 * https://github.com/rtk-ai/rtk
 * https://github.com/microsoft/playwright-mcp
 * https://github.com/wondelai/skills (https://skills.wondel.ai/skills/)
+* https://github.com/CodeGraphContext/CodeGraphContext
+* https://github.com/oraios/serena
 
 # Tools/IDE/Extensions
 * https://code.visualstudio.com/
